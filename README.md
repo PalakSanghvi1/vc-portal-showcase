@@ -118,4 +118,6 @@ when you press it again, and the result vanishes on reload because it was never 
 
 ---
 
-*Built by [Palak Sanghvi](https://github.com/PalakSanghvi1).*
+*Built by [Palak Sanghvi](https://github.com/PalakSanghvi1),
+[Pranav Sanghvi](https://github.com/PranavSanghvi) and
+[Thomas Bamforth](https://github.com/thomasbamforth).*
